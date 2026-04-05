@@ -7,7 +7,7 @@
 
 ## Authors
 
-- [Abdullah Moiz](https://www.github.com/Abdullah-moiz)
+- Ricky Jay
 
 ## Features
 
